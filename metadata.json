@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI - Traffic Monitor",
+  "description": "A multi-agent AI simulation for traffic monitoring. Uses Gemini Vision to detect vehicles, analyze congestion, and generate traffic control reports.",
+  "requestFramePermissions": []
+}
